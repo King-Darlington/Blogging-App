@@ -1,0 +1,93 @@
+/* Styles for the Edit Post Page */
+.edit-post-container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  max-width: 600px;
+  margin: 50px auto;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.edit-post-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2.5em;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input[type="text"],
+textarea,
+button {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 8px rgba(108, 99, 255, 0.2);
+  outline: none;
+}
+
+/* Save button styling */
+button {
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #5750d3;
+  transform: translateY(-2px);
+}
+
+
+header {
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+  align-items: center;
+  background: linear-gradient(135deg, #5bbdab 0%, #8a94be 100%);
+  width: 90%;
+  height: 70px;
+  margin: 0 auto;
+  padding-left: 150px;
+  padding-top: 10px;
+  margin-top: -10px;
+  margin-left: -10px;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  background: linear-gradient(135deg, #5bbdab 0%, #8a94be 100%);
+  width: 100%;
+  height: 50px;
+  margin: 0 auto;
+  font-size: 20px;
+}
+
+header #welcome {
+  color: #525258;
+  font-weight: bold;
+}
